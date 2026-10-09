@@ -1,2 +1,2 @@
 # portfoliowebsite
-https://shubhodportfolio.netlify.app/
+https://shubhod.netlify.app/
