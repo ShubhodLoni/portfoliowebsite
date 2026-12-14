@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="VisionSpeak illustration: a speech waveform flowing into a text bubble">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0v40" fill="none" stroke="#1c1c22" stroke-width="1"/></pattern>
+    <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <radialGradient id="r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6d28d9" stop-opacity=".3"/><stop offset="1" stop-color="#6d28d9" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#0b0b0e"/><rect width="800" height="450" fill="url(#g)"/>
+  <circle cx="400" cy="225" r="220" fill="url(#r)"/>
+  <g stroke="url(#a)" stroke-width="10" stroke-linecap="round">
+    <path d="M130 225v0M160 205v40M190 175v100M220 195v60M250 150v150M280 185v80M310 210v30M340 170v110M370 200v50"/>
+  </g>
+  <path d="M440 140h210a20 20 0 0 1 20 20v100a20 20 0 0 1-20 20H520l-40 34v-34h-40a20 20 0 0 1-20-20V160a20 20 0 0 1 20-20z" fill="#141419" stroke="#3a3a44" stroke-width="2"/>
+  <g stroke="#4a4a55" stroke-width="8" stroke-linecap="round"><path d="M455 185h170M455 210h130M455 235h150"/></g>
+</svg>

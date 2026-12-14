@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="CareerPilot-AI illustration: resume document connected to a career roadmap">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0v40" fill="none" stroke="#1c1c22" stroke-width="1"/></pattern>
+    <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <radialGradient id="r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".35"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#0b0b0e"/><rect width="800" height="450" fill="url(#g)"/>
+  <circle cx="400" cy="225" r="220" fill="url(#r)"/>
+  <rect x="150" y="95" width="170" height="230" rx="14" fill="#141419" stroke="#3a3a44" stroke-width="2"/>
+  <circle cx="190" cy="140" r="18" fill="#2a2a33"/>
+  <g stroke="#4a4a55" stroke-width="8" stroke-linecap="round"><path d="M222 134h70M222 150h46M178 192h112M178 214h96M178 236h112M178 258h74M178 280h100"/></g>
+  <path d="M340 210h60" stroke="#3a3a44" stroke-width="2" stroke-dasharray="6 8"/>
+  <path d="M420 300 C 480 300, 480 230, 540 230 S 600 150, 660 150" fill="none" stroke="url(#a)" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#0b0b0e" stroke="url(#a)" stroke-width="4"><circle cx="420" cy="300" r="12"/><circle cx="540" cy="230" r="12"/><circle cx="660" cy="150" r="14"/></g>
+  <circle cx="660" cy="150" r="5" fill="#c4b5fd"/>
+</svg>
